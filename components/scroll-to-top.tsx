@@ -32,9 +32,9 @@ export function ScrollToTop() {
     <button
       onClick={scrollToTop}
       aria-label="Scroll to top"
-      className="fixed bottom-6 right-6 z-50 flex size-11 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-xl border border-primary/20 transition-all hover:scale-110 active:scale-95 hover:bg-primary/90 focus:outline-hidden"
+      className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 flex size-10 sm:size-12 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-2xl border border-primary/20 transition-all hover:scale-110 active:scale-95 hover:bg-primary/90 focus:outline-hidden"
     >
-      <ArrowUp className="size-5" />
+      <ArrowUp className="size-4.5 sm:size-5" />
     </button>
   );
 }

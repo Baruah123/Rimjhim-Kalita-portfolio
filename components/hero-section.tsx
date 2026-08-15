@@ -11,9 +11,11 @@ export function HeroSection() {
 
   return (
     <section id="top" className="relative flex min-h-[calc(100vh-4rem)] flex-col justify-center overflow-hidden bg-background py-8 lg:py-10">
-      {/* Background Subtle Glow Highlights */}
-      <div className="pointer-events-none absolute -top-24 -left-20 size-[450px] rounded-full bg-emerald-500/5 blur-3xl" />
-      <div className="pointer-events-none absolute top-1/2 -right-20 size-[400px] rounded-full bg-amber-500/5 blur-3xl" />
+      {/* Background Subtle Glow Highlights (Contained inside overflow-hidden) */}
+      <div className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div className="absolute -top-24 -left-20 size-[450px] rounded-full bg-emerald-500/5 blur-3xl" />
+        <div className="absolute top-1/2 -right-20 size-[400px] rounded-full bg-amber-500/5 blur-3xl" />
+      </div>
 
       <div className="mx-auto w-full max-w-6xl px-6">
         <div className="grid items-center gap-8 md:grid-cols-12 lg:gap-12">
